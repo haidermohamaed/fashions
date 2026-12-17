@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ازياء حيدر محمد - تواصل معنا</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-row">
+    <a href="index.html" class="logo">
+      <img src="images/hero-fashion.svg" alt="شعار ازياء حيدر محمد">
+      <span>ازياء حيدر محمد</span>
+    </a>
+    <button class="menu-btn" onclick="toggleMenu()">القائمة</button>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html" class="active">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page section">
+    <h1>تواصل معنا</h1>
+    <div class="contact-row">
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="name">الاسم</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="subject">الموضوع</label>
+          <input type="text" id="subject" name="subject" required>
+        </div>
+        <div class="form-group">
+          <label for="reserve">نوع الموعد</label>
+          <select id="reserve" name="reserve">
+            <option value="لا يوجد موعد">بدون موعد</option>
+            <option value="موعد قياس">موعد قياس</option>
+            <option value="استشارة تنسيق">استشارة تنسيق</option>
+            <option value="تفصيل خاص">تفصيل خاص</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">الرسالة</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn">إرسال</button>
+      </form>
+
+      <div class="contact-info">
+        <h3>معلومات التواصل</h3>
+        <p>العنوان: الحلة، بابل، شارع الكفل الرئيسي</p>
+        <p>الهاتف: ٠٧٨٠١٢٣٤٥٦٧</p>
+        <p>البريد الإلكتروني: info@haider-fashion-example.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>جميع الحقوق محفوظة &copy; ازياء حيدر محمد</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
