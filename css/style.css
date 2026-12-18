@@ -438,3 +438,44 @@ img {
     font-size: 0.9rem;
   }
 }
+
+/* ===== معرض صور داخل كل كارد ===== */
+.card .card-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 8px;
+  background-color: #ffffff;
+}
+
+.card .card-gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  box-shadow: none;
+  cursor: pointer;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.card .card-gallery img.main {
+  grid-column: 1 / -1;
+  aspect-ratio: 4 / 3;
+}
+
+.card .card-gallery img:hover {
+  border-color: #c9a24b;
+  box-shadow: 0 8px 18px rgba(31, 42, 68, 0.35);
+  transform: scale(1.03);
+}
+
+@media (max-width: 700px) {
+  .card .card-gallery img {
+    aspect-ratio: 1 / 1;
+  }
+  .card .card-gallery img.main {
+    aspect-ratio: 4 / 3;
+  }
+}
